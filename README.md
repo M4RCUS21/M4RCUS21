@@ -59,11 +59,4 @@ Técnico Superior en Desarrollo de Aplicaciones Web (CIP FP Batoi, 2026) y Técn
 
 </div>
 
-## Estadísticas
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=M4RCUS21&show_icons=true&theme=transparent&hide_border=true" width="48%" alt="Estadísticas de GitHub" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4RCUS21&layout=compact&theme=transparent&hide_border=true" width="48%" alt="Lenguajes más usados" />
-
-</div>
